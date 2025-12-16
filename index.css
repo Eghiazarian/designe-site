@@ -1,0 +1,148 @@
+.Barcelona {
+    text-align: center;
+
+}
+
+.FCB {
+    width: 100%;
+
+}
+
+
+.cort>div>img {
+    width: 200px;
+}
+
+.mark {
+    text-align: center;
+
+}
+
+.back {
+    display: flex;
+    justify-content: space-between;
+}
+
+.midfielder {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+
+.atack {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+body {
+
+    background-image: url("https://as2.ftcdn.net/jpg/16/97/66/39/1000_F_1697663980_G0LFIGNtdjCbt8zODmqcsiW2XiQkq04Z.jpg");
+    
+}
+
+body .cort {
+    background-image: url(" https://us.123rf.com/450wm/baitong333/baitong3331110/baitong333111000011/11059934-football-field.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    border-radius: 20px;
+    box-shadow: 0 0 15px 8px white;
+}
+
+.barca {
+    display: flex;
+    justify-content: space-between;
+}
+
+.Barcelona {
+    width: 26%;
+    font-size: large;
+    background: rgb(72, 72, 209);
+    border-radius: 30px;
+    padding: 15px;
+    margin: 25px;
+    border: 1px solid black;
+    box-shadow: 0 0 20px 10px rgb(175, 12, 12);
+    animation: 3.5s infinite;
+    color: black;
+}
+
+.BarcelonaArm {
+    width: 35%;
+    font-size: medium;
+    background: rgb(72, 72, 209);
+    border-radius: 25px;
+    padding: 15px;
+    margin: 25px;
+    border: 1px solid black;
+    box-shadow: 0 0 20px 10px rgb(175, 12, 12);
+    animation: 3.5s infinite;
+    color: black;
+}
+
+.Barcelona:hover {
+    background: rgb(175, 12, 12);
+    box-shadow: 0 0 20px 10px rgb(72, 72, 209);
+    color: white;
+
+}
+
+.BarcelonaArm:hover {
+    background: rgb(175, 12, 12);
+    box-shadow: 0 0 20px 10px rgb(72, 72, 209);
+    color: white;
+
+}
+
+.logo {
+    position: relative;
+}
+
+.box {
+    position: absolute;
+    box-shadow: 0 0 20px 10px rgb(211, 211, 219);
+    width: 70%;
+    height: 180px;
+    top: 20px;
+    left: 32px;
+    border-radius: 30%;
+    z-index: -1;
+}
+
+.logoRevolution {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.logoRevolution>div {
+    border: 1px solid black;
+    background: #f8f9fa;
+    text-align: center;
+    height: 180px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.logoRevolution>div>img{
+    width: 200px;
+}
+
+
+article {
+    width: 70%;
+    padding: 15px;
+    margin: 10px;
+    height: 180px;
+    background: white;
+    border: 1px solid black;
+    display: none;
+
+}
+
+
+#text, #text-one, #text-two, #text-three, #text-four, #text-five, #text-six{
+    height: 280px;
+}
